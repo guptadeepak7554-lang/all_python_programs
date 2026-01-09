@@ -1,0 +1,5 @@
+file = open("Deepak.txt","w")
+file.write("hello,this is a test file.\nile=")
+file.write("This is a second line.\n")
+file.write("my name is deepak.\n")
+file.close()
